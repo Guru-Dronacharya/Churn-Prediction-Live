@@ -1,0 +1,18 @@
+# Ignore the virtual environment (This is likely the 1GB culprit!)
+venv/
+.venv/
+env/
+
+# Ignore Python cache
+**/__pycache__/
+*.pyc
+
+# Ignore data files if they are huge (your model.pkl is all you need)
+*.csv
+*.xlsx
+
+# Ignore git and local IDE settings
+.git/
+.ipynb_checkpoints/
+.vscode/
+.idea/
